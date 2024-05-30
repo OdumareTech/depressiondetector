@@ -1,4 +1,5 @@
 import pickle
+import numpy as np
 import streamlit as st
 from sklearn.feature_extraction.text import CountVectorizer
 
